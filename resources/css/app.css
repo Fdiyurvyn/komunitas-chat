@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles minimal */
+.chat-message {
+    @apply transition-all duration-200;
+}
+
+.chat-message:hover {
+    @apply bg-gray-50;
+}
+
+.online-dot {
+    @apply w-2 h-2 bg-green-500 rounded-full;
+}
+
+.offline-dot {
+    @apply w-2 h-2 bg-gray-400 rounded-full;
+}
+
+/* Scrollbar styling */
+#messages {
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e0 #f7fafc;
+}
+
+#messages::-webkit-scrollbar {
+    width: 6px;
+}
+
+#messages::-webkit-scrollbar-track {
+    @apply bg-gray-100;
+}
+
+#messages::-webkit-scrollbar-thumb {
+    @apply bg-gray-400 rounded;
+}
